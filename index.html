@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Human Rights Mediation Council & Services - Application</title>
+  <style>
+    :root {
+      --primary: #006d4f;
+      --primary-dark: #004d38;
+      --bg: #f8f9fa;
+      --card-bg: #ffffff;
+      --text: #1a1a1a;
+      --gray: #6c757d;
+      --shadow: 0 4px 20px rgba(0,0,0,0.08);
+      --input-shadow: inset 0 2px 4px rgba(0,0,0,0.06);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: var(--bg);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+      padding: 1rem;
+    }
+
+    .form-container {
+      max-width: 720px;
+      margin: 2rem auto;
+      background: var(--card-bg);
+      border-radius: 16px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      padding: 1.5rem;
+    }
+
+    .logo-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 2rem;
+      padding: 1rem;
+      background: rgba(255,255,255,0.92);
+      border-radius: 12px;
+      backdrop-filter: blur(8px);
+      box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    }
+
+    .logo-header img {
+      width: 90px;
+      height: auto;
+      border-radius: 12px;
+      object-fit: contain;
+    }
+
+    h2 {
+      font-size: 1.6rem;
+      color: var(--primary);
+      text-align: center;
+      margin-bottom: 0.5rem;
+    }
+
+    h3 {
+      font-size: 1.25rem;
+      color: var(--gray);
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+
+    fieldset {
+      border: none;
+      margin-bottom: 2rem;
+    }
+
+    legend {
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--primary);
+      margin-bottom: 1.2rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 2px solid var(--primary);
+      display: inline-block;
+    }
+
+    .form-group {
+      margin-bottom: 1.4rem;
+    }
+
+    label {
+      display: block;
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: #444;
+      margin-bottom: 0.4rem;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 0.9rem 1rem;
+      border: 1px solid #d1d5db;
+      border-radius: 10px;
+      font-size: 1rem;
+      background: #f9fafb;
+      transition: all 0.25s ease;
+      box-shadow: var(--input-shadow);
+    }
+
+    input:focus, select:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 4px rgba(0,109,79,0.12);
+      background: white;
+    }
+
+    button.toggle-payment {
+      background: linear-gradient(135deg, #28a745, #218838);
+      color: white;
+      border: none;
+      padding: 1rem 2rem;
+      font-size: 1.05rem;
+      font-weight: 600;
+      border-radius: 12px;
+      cursor: pointer;
+      display: block;
+      margin: 1.8rem auto;
+      transition: transform 0.2s, box-shadow 0.2s;
+      min-height: 52px;
+    }
+
+    button.toggle-payment:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(40,167,69,0.3);
+    }
+
+    #payment-details {
+      background: #f8f9fa;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 1.4rem;
+      margin: 1.5rem 0;
+      transition: opacity 0.3s ease;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    button[type="submit"] {
+      background: var(--primary);
+      color: white;
+      border: none;
+      padding: 1.1rem;
+      font-size: 1.1rem;
+      font-weight: 600;
+      border-radius: 12px;
+      cursor: pointer;
+      width: 100%;
+      transition: all 0.25s;
+      min-height: 56px;
+    }
+
+    button[type="submit"]:hover {
+      background: var(--primary-dark);
+      transform: translateY(-2px);
+    }
+
+    .payment-note {
+      text-align: center;
+      color: #c53030;
+      font-weight: 600;
+      font-size: 0.95rem;
+      margin: 1rem 0;
+    }
+
+    .social-buttons {
+      text-align: center;
+      margin-top: 2.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1rem;
+    }
+
+    .social-buttons a {
+      padding: 0.8rem 1.5rem;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 600;
+      color: white;
+      font-size: 0.95rem;
+      transition: all 0.2s;
+      min-width: 160px;
+      text-align: center;
+    }
+
+    .whatsapp-btn { background: #25D366; }
+    .whatsapp-btn:hover { background: #1ebe5b; transform: translateY(-2px); }
+
+    .facebook-btn { background: #1877f2; }
+    .facebook-btn:hover { background: #0e65d2; transform: translateY(-2px); }
+
+    .website-btn { background: #28a745; }
+    .website-btn:hover { background: #218838; transform: translateY(-2px); }
+
+    /* Responsive adjustments */
+    @media (min-width: 480px) {
+      .form-container { padding: 2.5rem; }
+      .logo-header img { width: 110px; }
+    }
+
+    @media (min-width: 768px) {
+      .form-container { padding: 3rem; }
+      h2 { font-size: 2rem; }
+      .logo-header img { width: 130px; }
+      .social-buttons { gap: 1.5rem; }
+    }
+
+    @media (min-width: 1024px) {
+      .form-container { max-width: 800px; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="form-container">
+    <div class="logo-header">
+      <img src="https://i.imgur.com/1QjRLsL.jpeg" alt="Organization Logo Left">
+      <img src="https://i.ibb.co/cShtR2Qz/20250810-010513.jpg" alt="Organization Logo Right">
+    </div>
+
+    <form action="https://formsubmit.co/humanrightsmediation@gmail.com" method="POST">
+      <!-- Helpful hidden fields for better email formatting -->
+      <input type="hidden" name="_subject" value="New Application - Human Rights Mediation Council">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false"> <!-- optional: disable captcha if you prefer -->
+
+      <h2>HUMAN RIGHTS MEDIATION COUNCIL & SERVICES</h2>
+      <h3>APPLICATION FORM</h3>
+
+      <fieldset>
+        <legend>Personal Information</legend>
+        <div class="form-group">
+          <label for="full-name">Full Name</label>
+          <input type="text" id="full-name" name="Full Name" placeholder="Enter your full name" required>
+        </div>
+        <div class="form-group">
+          <label for="dob">Date of Birth</label>
+          <input type="date" id="dob" name="Date of Birth" required>
+        </div>
+        <div class="form-group">
+          <label for="nationality">Nationality</label>
+          <input type="text" id="nationality" name="Nationality" placeholder="e.g., Nigerian" required>
+        </div>
+        <div class="form-group">
+          <label for="state-origin">State of Origin</label>
+          <select id="state-origin" name="State of Origin" required>
+            <option value="">Select State of Origin</option>
+            <option>Abia</option>
+            <option>Adamawa</option>
+            <option>Akwa Ibom</option>
+            <option>Anambra</option>
+            <option>Bauchi</option>
+            <option>Bayelsa</option>
+            <option>Benue</option>
+            <option>Borno</option>
+            <option>Cross River</option>
+            <option>Delta</option>
+            <option>Ebonyi</option>
+            <option>Edo</option>
+            <option>Ekiti</option>
+            <option>Enugu</option>
+            <option>Gombe</option>
+            <option>Imo</option>
+            <option>Jigawa</option>
+            <option>Kaduna</option>
+            <option>Kano</option>
+            <option>Katsina</option>
+            <option>Kebbi</option>
+            <option>Kogi</option>
+            <option>Kwara</option>
+            <option>Lagos</option>
+            <option>Nasarawa</option>
+            <option>Niger</option>
+            <option>Ogun</option>
+            <option>Ondo</option>
+            <option>Osun</option>
+            <option>Oyo</option>
+            <option>Plateau</option>
+            <option>Rivers</option>
+            <option>Sokoto</option>
+            <option>Taraba</option>
+            <option>Yobe</option>
+            <option>Zamfara</option>
+            <option>FCT</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="lga">Local Government Area (LGA)</label>
+          <input type="text" id="lga" name="LGA" placeholder="Enter your LGA" required>
+        </div>
+        <div class="form-group">
+          <label for="nin">NIN Number</label>
+          <input type="text" id="nin" name="NIN" placeholder="Enter your 11-digit NIN" required pattern="\d{11}" title="NIN must be 11 digits">
+        </div>
+        <div class="form-group">
+          <label for="religion">Religion</label>
+          <input type="text" id="religion" name="Religion" placeholder="e.g., Islam, Christianity" required>
+        </div>
+        <div class="form-group">
+          <label for="disability">Disability (if any)</label>
+          <input type="text" id="disability" name="Disability" placeholder="None or specify">
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Contact Information</legend>
+        <div class="form-group">
+          <label for="address">Full Address</label>
+          <input type="text" id="address" name="Address" placeholder="Enter your complete address" required>
+        </div>
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="Phone" placeholder="e.g., 08012345678" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="Email" placeholder="Enter your email" required>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Education Background</legend>
+        <div class="form-group">
+          <label for="education-level">Highest Education Level</label>
+          <select id="education-level" name="Education Level" required>
+            <option value="">Select Highest Education Level</option>
+            <option value="Primary School">Primary School</option>
+            <option value="Secondary School">Secondary School</option>
+            <option value="Tertiary Institution">Tertiary Institution</option>
+          </select>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Guarantor Information</legend>
+        <div class="form-group">
+          <label for="guarantor-name">Guarantor Full Name</label>
+          <input type="text" id="guarantor-name" name="Guarantor Name" placeholder="Enter guarantor's full name" required>
+        </div>
+        <div class="form-group">
+          <label for="guarantor-address">Guarantor Address</label>
+          <input type="text" id="guarantor-address" name="Guarantor Address" placeholder="Enter guarantor's address" required>
+        </div>
+        <div class="form-group">
+          <label for="guarantor-phone">Guarantor Phone Number</label>
+          <input type="tel" id="guarantor-phone" name="Guarantor Phone" placeholder="e.g., 08012345678" required>
+        </div>
+        <div class="form-group">
+          <label for="guarantor-email">Guarantor Email Address</label>
+          <input type="email" id="guarantor-email" name="Guarantor Email" placeholder="Enter guarantor's email" required>
+        </div>
+      </fieldset>
+
+      <button type="button" class="toggle-payment" onclick="togglePayment()">
+        Make Payment Here
+      </button>
+
+      <div id="payment-details" class="hidden">
+        <h4>Bank Payment Details</h4>
+        <p><b>Account Name:</b> HUMAN RIGHTS MEDIATION AND SERVICES</p>
+        <p><b>Account Number:</b> 6633553750</p>
+        <p><b>Bank:</b> MONIEPOINT</p>
+        <p style="margin-top:1rem; font-weight:600;">Please make payment of ₦7,500 and enter the reference below:</p>
+        <div class="form-group">
+          <label for="payment-ref">Payment Reference / Receipt Number</label>
+          <input type="text" id="payment-ref" name="Payment Reference" placeholder="Enter reference number" required>
+        </div>
+      </div>
+
+      <p class="payment-note">Please complete payment before submitting the application</p>
+
+      <button type="submit">Submit Application</button>
+
+      <!-- Keep your original redirect if desired -->
+      <input type="hidden" name="_redirect" value="https://codepen.io/Sani-Ahmad/pen/MYavyMX" />
+    </form>
+
+    <div class="social-buttons">
+      <a href="https://wa.me/2349163635523?text=Hello%20Center%20for%20Justice%20Human%20Rights%2C%20I%20just%20submitted%20my%20application" target="_blank" class="whatsapp-btn">
+        Chat on WhatsApp
+      </a>
+      <a href="https://www.facebook.com/Center4Justice" target="_blank" class="facebook-btn">
+        Follow on Facebook
+      </a>
+      <a href="https://yourwebsite.com" target="_blank" class="website-btn">
+        Visit Website
+      </a>
+    </div>
+  </div>
+
+  <script>
+    function togglePayment() {
+      const details = document.getElementById('payment-details');
+      const btn = document.querySelector('.toggle-payment');
+      details.classList.toggle('hidden');
+      btn.textContent = details.classList.contains('hidden') 
+        ? 'Make Payment Here' 
+        : 'Hide Payment Details';
+    }
+
+    // Reset form after submission (small delay to allow FormSubmit to process)
+    document.querySelector('form').addEventListener('submit', function() {
+      setTimeout(() => this.reset(), 1500);
+    });
+  </script>
+
+</body>
+</html>
+    
+  </body>
+  
+</html>
